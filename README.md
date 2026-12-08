@@ -1,0 +1,1 @@
+# pre6-clima-duckdb
